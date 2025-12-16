@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 style="color:#4f46e5;">Blog Posts</h1>
+{% for post in posts %}
+    <div style="margin-bottom:20px; padding:15px; border-left:4px solid #4f46e5; background-color:#f0f0ff; border-radius:5px;">
+        <h2>{{ post.title }}</h2>
+        <p>{{ post.content }}</p>
+    </div>
+{% else %}
+    <p>No posts available yet.</p>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 style="color:#4f46e5;">Contact Me</h1>
+<form method="post" style="display:flex; flex-direction:column;">
+    <label>Name:</label>
+    <input type="text" name="name" style="padding:8px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;">
+    
+    <label>Email:</label>
+    <input type="email" name="email" style="padding:8px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;">
+    
+    <label>Message:</label>
+    <textarea name="message" rows="4" style="padding:8px; margin-bottom:10px; border-radius:5px; border:1px solid #ccc;"></textarea>
+    
+    <button type="submit" style="background-color:#4f46e5; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">Send Message</button>
+</form>
+{% if message %}
+    <p style="margin-top:15px; color:green;">{{ message }}</p>
+{% endif %}
+{% endblock %}
